@@ -18,3 +18,21 @@
 * Nuevamente, mas de manejo de la herramienta, pero en algunas ocasiones no se detiene en el punto donde hubo un error sino que sigue cometiendo errores hasta que llega a un error critico
 
 # Kraken
+## Pros
+* Es una herramienta ligera que no requiere altos recursos de procesamiento.
+* Permite construir un proyecto base que trae incorporada una estructura de archivos aplicando patron BDD, lo que permite integrar a otros roles del negocio a entender y construir las pruebas desde otra perspectiva.
+* Permite realizar comandos de señalización para probar aplicaciones donde intervienen varios usuarios.
+* Tiene soporte multiplataforma, lo que permite realizar pruebas a una aplicación desde diferentes dispositivos y sistemas operativos.
+* Facilita la creación de escenarios de pruebas con datos aleatorios gracias a la integración con Faker y otras librerias.
+* Posibilidad de poder reusar un faker utilizado en un escenario anterior.
+
+## Contras
+* La documentación no es suficientemente completa, especialmente para indicar posibles problemas durante la instalación y cómo se podrían resolver.
+* No hay documentación sobre como realizar la ejecución de las pruebas en casos donde existan múltiples escenarios y features.
+* La construcción del proyecto base no trae por defecto la creación de archivos que cumplan con patrones de diseño como Page Object o screenplay.
+* La documentación es confusa respecto a los identificadores que pueden utilizarse con faker, dado que la estructura propuesta como $FAKERNAME_ID no es clara. En realidad la estructura se compone del tipo de dato (Name,Number,Email,String,String,Date,URL) y el ID. Ejemplo: number_3, string_2.
+* A pesar de que es posible varios archivos .step para construir la lógica de los casos de prueba, no hay una referencia sobre está característica en la documentación.
+* No hay información sobre cómo ejecutar varios escenarios de manera secuencial, lo que requiere una gran capacidad de procesamiento en casos donde existen muchos escenarios.
+
+
+
